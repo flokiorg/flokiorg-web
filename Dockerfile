@@ -1,5 +1,5 @@
 # flokicoin.org: the Next.js static export, served by Caddy.
-# Bases are pinned by digest: chabka-flokicoin deploys only pinned images.
+# Bases are pinned by digest: the ops seat deploys only pinned images.
 FROM node:22-alpine@sha256:1314fb30ec37592d5845e5a160d522c0e680972aa534549940b8d73bde88481a AS build
 WORKDIR /app
 RUN corepack enable

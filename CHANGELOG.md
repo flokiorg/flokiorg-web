@@ -37,7 +37,7 @@ The first release cut from a tag.
 ### Changed
 
 - Releases are now cut on org-flokicoin's grasp: a `vYYYY.MM.DD` heading
-  here, then a tag of the same name on its merge commit. chabka-flokicoin
+  here, then a tag of the same name on its merge commit. The ops seat
   builds and deploys the tag. Cloudflare still builds `main` until the cutover.
 
 ## [2026-10]

@@ -32,6 +32,10 @@ yarn build
 ```
 Output: `out/` (configured via `next.config.js`).
 
+The Dockerfile builds under `/build` and exports `out/` to `/assets` in a scratch
+image. A tagged release supplies these plain files to Cloudflare; the deployment
+is declared in `org-flokicoin` at `deploy/flokiorg-web/`.
+
 **Preview static build**
 ```bash
 yarn serve

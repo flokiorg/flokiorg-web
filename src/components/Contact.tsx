@@ -17,6 +17,12 @@ const Contact = () => {
           <span> {t("contact.title4")}</span>
         </h2>
 
+        <p className={styles.join}>
+          <a href="https://docs.flokicoin.org/join" className="no-external-icon">
+            {t("contact.join")}
+          </a>
+        </p>
+
         <div className={styles.socialIcons}>
           {socials.map((social: any, index: number) => (
             <a

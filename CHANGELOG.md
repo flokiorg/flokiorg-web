@@ -10,6 +10,18 @@ release.
 > the live site serves content from `main` well after that date. Do not deploy
 > from `static` — it would roll the site back about a year.
 
+## [Unreleased]
+
+### Fixed
+
+- flokicoin.org/discord and flokicoin.org/telegram were "page not found". They
+  lead to docs.flokicoin.org/join now. Each is a small page that forwards, as the
+  site is files only.
+
+### Removed
+
+- Every link to Discord and Telegram. The contact section links to the join page.
+
 ## [v2026.11.17]
 
 The same code as v2026.11.16, released again: v2026.11.16's build never ran

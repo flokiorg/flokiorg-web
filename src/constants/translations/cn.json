@@ -21,17 +21,6 @@
         "link": "https://x.com/flokicoin_dao"
       },
       {
-        "name": "Telegram",
-        "icon": "/img/telegram.svg",
-        "link": "https://flokicoin.org/telegram"
-      },
-      {
-        "name": "Discord",
-        "icon": "/img/discord.png",
-        "link": "https://flokicoin.org/discord",
-        "width": 21
-      },
-      {
         "name": "Github",
         "icon": "/img/github.png",
         "link": "https://github.com/flokiorg"
@@ -303,21 +292,12 @@
     "title2": "乐趣",
     "title3": "塑造",
     "title4": "未来",
+    "join": "我们的社区在 Nostr 上，入口即将开放。",
     "socials": [
       {
         "name": "X",
         "icon": "/img/x.png",
         "link": "https://x.com/flokicoin_dao"
-      },
-      {
-        "name": "Telegram",
-        "icon": "/img/telegram.svg",
-        "link": "https://flokicoin.org/telegram"
-      },
-      {
-        "name": "Discord",
-        "icon": "/img/discord.png",
-        "link": "https://flokicoin.org/discord"
       },
       {
         "name": "GitHub",
@@ -425,16 +405,6 @@
             "icon": "/img/x.png",
             "label": "X",
             "link": "https://x.com/flokicoin_dao"
-          },
-          {
-            "icon": "/img/telegram.svg",
-            "label": "Telegram",
-            "link": "https://flokicoin.org/telegram"
-          },
-          {
-            "icon": "/img/discord.png",
-            "label": "Discord",
-            "link": "https://flokicoin.org/discord"
           },
           {
             "icon": "/img/github.png",

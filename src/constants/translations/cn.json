@@ -131,7 +131,7 @@
   },
   "roadmap": {
     "sectionLabel": "里程碑",
-    "subtitle": "社区",
+    "subtitle": "项目",
     "subtitleHighlight": "里程碑",
     "remainingSubtitle": "成就和未完成的任务.",
     "intro": "每一个里程碑都体现了协作的力量：它通过我们的沟通渠道塑造，并由 <a href='https://docs.flokicoin.org/lokichain/fips' target='_blank'>FIPs</a>（Flokicoin 改进提案）指引；同时，<a href='https://docs.flokicoin.org/wof/#what-is-a-fep' target='_blank'>FEPs</a>（趣味增强提案）为 WoF 运动开辟新的路径。",
@@ -481,7 +481,7 @@
         ]
       },
       { 
-        "title": "社区", 
+        "title": "更多",
         "links": [ 
           { "label": "资产", "link": "/assets" },
           { "label": "资源", "link": "https://docs.flokicoin.org/lokihub/resources" }

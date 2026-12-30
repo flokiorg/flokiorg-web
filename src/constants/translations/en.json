@@ -131,7 +131,7 @@
   },
   "roadmap": {
     "sectionLabel": "Milestones",
-    "subtitle": "Community",
+    "subtitle": "Project",
     "subtitleHighlight": "Milestone",
     "remainingSubtitle": "Achievements and Backlog.",
     "intro": "Each milestone reflects the strength of collaboration, shaped through our communication channels and guided by <a href='https://docs.flokicoin.org/lokichain/fips' target='_blank'>FIPs</a> (Flokicoin Improvement Proposals), while <a href='https://docs.flokicoin.org/wof/#what-is-a-fep' target='_blank'>FEPs</a> (Fun Enhancement Possibilities) open new paths within the WoF movement.",
@@ -525,7 +525,7 @@
         ]
       },
       {
-        "title": "Community",
+        "title": "More",
         "links": [
           { "label": "Assets", "link": "/assets" },
           { "label": "Resources", "link": "https://docs.flokicoin.org/lokihub/resources" }

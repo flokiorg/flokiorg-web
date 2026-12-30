@@ -18,7 +18,7 @@ export const DEFAULT_IMAGE_ALT = "The hero graphic";
 export const DEFAULT_IMAGE_WIDTH = 1200;
 export const DEFAULT_IMAGE_HEIGHT = 626;
 export const DEFAULT_IMAGE_TYPE = "image/png";
-export const DEFAULT_AUTHOR = "Flokicoin Community";
+export const DEFAULT_AUTHOR = "Flokicoin";
 export const TWITTER_HANDLE = "@flokicoin_dao";
 
 export type SeoMetadata = {

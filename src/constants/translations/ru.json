@@ -131,7 +131,7 @@
   },
   "roadmap": {
     "sectionLabel": "Этапы",
-    "subtitle": "Сообщество",
+    "subtitle": "Проект",
     "subtitleHighlight": "Вехи",
     "remainingSubtitle": "Достижения и незавершенные задачи.",
     "intro": "Каждая веха отражает силу сотрудничества, сформированного через наши каналы общения и направляемого <a href='https://docs.flokicoin.org/lokichain/fips' target='_blank'>FIPs</a> (Flokicoin Improvement Proposals), тогда как <a href='https://docs.flokicoin.org/wof/#what-is-a-fep' target='_blank'>FEPs</a> (Fun Enhancement Possibilities) открывают новые пути в движении WoF.",
@@ -471,7 +471,7 @@
           { "label": "Запустить оператора", "link": "https://docs.flokicoin.org/lokichain#run-a-node" }
         ]
       },
-      { "title": "Сообщество", 
+      { "title": "Ещё",
         "links": [
           { "label": "Активы", "link": "/assets" }, 
           { "label": "Ресурсы", "link": "https://docs.flokicoin.org/lokihub/resources" }

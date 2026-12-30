@@ -21,17 +21,6 @@
         "link": "https://x.com/flokicoin_dao"
       },
       {
-        "name": "Telegram",
-        "icon": "/img/telegram.svg",
-        "link": "https://flokicoin.org/telegram"
-      },
-      {
-        "name": "Discord",
-        "icon": "/img/discord.png",
-        "link": "https://flokicoin.org/discord",
-        "width": 21
-      },
-      {
         "name": "Github",
         "icon": "/img/github.png",
         "link": "https://github.com/flokiorg"
@@ -303,21 +292,12 @@
     "title2": "Fun",
     "title3": "Shape the",
     "title4": "Future",
+    "join": "Our community is on Nostr, the way in opens soon.",
     "socials": [
       {
         "name": "X",
         "icon": "/img/x.png",
         "link": "https://x.com/flokicoin_dao"
-      },
-      {
-        "name": "Telegram",
-        "icon": "/img/telegram.svg",
-        "link": "https://flokicoin.org/telegram"
-      },
-      {
-        "name": "Discord",
-        "icon": "/img/discord.png",
-        "link": "https://flokicoin.org/discord"
       },
       {
         "name": "GitHub",
@@ -392,7 +372,7 @@
       {
         "title": "12. Updates and Contact",
         "subtitle": "Community-governed changes",
-        "description": "These terms may change as the community adapts to new regulations or technical developments. Updates will be posted with a revised effective date, and continued use signifies acceptance. For general questions, reach out via contact@flokicoin.org or the official Discord—responses are handled by volunteers."
+        "description": "These terms may change as the community adapts to new regulations or technical developments. Updates will be posted with a revised effective date, and continued use signifies acceptance. For general questions, reach out via contact@flokicoin.org—responses are handled by volunteers."
       }
     ]
   },
@@ -437,7 +417,7 @@
       {
         "title": "8. Contact and Complaints",
         "subtitle": "How to reach us or regulators",
-        "description": "If you have privacy questions, email contact@flokicoin.org or join the official Discord. There is no dedicated legal team, so please allow time for a volunteer response. You may also lodge a complaint with your local data protection authority if you believe our handling of your data violates applicable law."
+        "description": "If you have privacy questions, email contact@flokicoin.org. There is no dedicated legal team, so please allow time for a volunteer response. You may also lodge a complaint with your local data protection authority if you believe our handling of your data violates applicable law."
       },
       {
         "title": "9. Updates",
@@ -460,16 +440,6 @@
             "icon": "/img/x.png",
             "label": "X",
             "link": "https://x.com/flokicoin_dao"
-          },
-          {
-            "icon": "/img/telegram.svg",
-            "label": "Telegram",
-            "link": "https://flokicoin.org/telegram"
-          },
-          {
-            "icon": "/img/discord.png",
-            "label": "Discord",
-            "link": "https://flokicoin.org/discord"
           },
           {
             "icon": "/img/github.png",
